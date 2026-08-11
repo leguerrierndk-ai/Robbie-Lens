@@ -1,0 +1,52 @@
+.portfolio-section-photos {
+  background-color: rgb(243, 188, 230);
+}
+
+.portfolio-section-photos h2 {
+  color: #242424;
+  margin-bottom: 80px;
+}
+
+.grid-paysages {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 300px 300px 300px;
+  gap: 15px;
+}
+
+.grid-portraits {
+  display: grid;                     /*creer un systeme de mise en page en deux dimensions */
+  grid-template-columns: 1fr 1fr 1fr;/*cree 3 colones de largeur egale*/
+  grid-template-rows: 300px 300px; /*cree deux rangees de 300px chacune*/
+  gap: 15px;
+}
+
+.grid-paysages img,
+.grid-portraits img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.lien-conteneur-photo {
+  position: relative;/*cree deux rangees de 300px chacune*/
+}
+
+.photo-hover {
+  position: absolute;/*sort l'element du flux normal pour le placer au dessus de l'element parent*/
+  top: 0;/*en fixant tout ces attribus a 0 on force l'element a recouvrir a 100% toute la surface du
+  conteneur parent */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;/*active le flexbox pour aligner facilement le contenu interieur*/
+  align-items: center;/*centre le contenu interieur verticalement*/
+  justify-content: center;/*centre le contenu horizontalement*/
+  font-size: 1.5em;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: none;/*cree deux rangees de 300px chacune*/
+}
+
+.lien-conteneur-photo:hover .photo-hover {
+  display: flex;
+}
