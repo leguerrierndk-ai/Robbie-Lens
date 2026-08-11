@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil-Robbie Lens Photographie</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope&family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+     <!--creeons un header contenant le logo de la page ainsi que les liens des autres pages -->
+    <header>
+        <nav>
+    <div class="Logo-haut">
+    <a href="index.html" class="icone"><img src="logos/logo.png" alt="Logo de la page"></a>
+    </div>
+     <a href="index.html">Accueil</a>
+     <a href="A-Propos.html">A Propos</a>
+     <a href="portfolio.html">Portfolio</a>
+   </div>
+    </nav>
+    </header>
+    <main>
+    <section class="introduction">
+       <div>
+        <h1>Photographie</h1>
+        <p>
+            Où <em>professionalisme</em> s'allie avec <em>passion</em>. Depuis plus de 5 ans maintenant, j’exerce mon métier avec la passion
+            qui m'anime : capturer l'essence de chaque instant.
+        </p>
+        <img src="photo/robbie-lens.png" alt="photo">
+        </div>
+         <!--creons un lien nommer un projet?Ecrivez-moi qui conduira au formulaire pour le 
+         remplissage -->
+        <a href="#formulaire" class="ajout">Un Projet? Ecrivez-moi</a>
+    </section>
+     <!--creons une section les-paysages contenant des blocs pour les images,
+     deux blocs c'est pour pouvoir facilement appliquer un style css sur une categorie
+     d'image-->
+    <section class=" les-paysages">
+       <h2>Mes Images</h2>
+       <div>
+            <img src="images/element-1.png" alt="paysage-recif">
+            <img src="images/element-2.png" alt="paysage-source-chaude">
+            <img src="images/element-3.png" alt="paysage-plage">
+       </div>
+       <div>
+            <img src="images/element-4.png" alt="horizon">
+            <img src="images/element-5.png" alt="montagne">
+            <img src="images/element-6.png" alt="beau-paysage">
+       </div>
+    </section>
+     <!--le bloc section gerant le formulaire-->
+    <section id="formulaire" class="section-formulaire">
+            <h2>Parlons de votre projet</h2>
+            <form method="get" action="#">
+                 <!--le bloc pour creer une zone de saisi pour le nom-->
+                <div class="form-nom-email">
+                    <div class="form-column">
+                        <label for="nom">nom</label>
+                        <input type="text" name="nom" id="nom" >
+                    </div>
+                     <!--ici c'est le bloc pour email-->
+                    <div class="form-column">
+                        <label for="email">email</label>
+                        <input type="email" name="email" id="email" >
+                    </div>
+                </div>
+                <!--Dans le bloc section formulaire creeons un label nomme message avec un textarea
+                avec une capacite de contenu de 10 lignes ainsi qu'un boutton avec la valeur envoyer-->
+                <label for="message">message</label>
+                <textarea name="message" id="message" rows="10"></textarea>
+                <input type="submit" value="ENVOYER" class="cta" >
+            </form>
+    </section>
+    </main>
+    <!--creons un pieds de page avec la balise footer-->
+    <footer>
+         <!--creeons un bloc pour contenir le logos de la page qui se placera en bas de la page-->
+      <div class="Logo-bas">
+         <!--creeons un lien ayant pour reference le lien de la page accueil suivi de l'image du 
+         logo robbie lens-->
+        <a href="index.html" class="icone"><img src="logos/logo.png" alt="Logo de la page"></a>
+      </div>
+       <!--ici on insere des liens contenant des url des pages twitter et instagram ainsi que leur logo 
+       lorsqu'on cliquera sur le logo en pieds de page ca conduira aux differents sites concernes-->
+      <a target="_blank" href="https://twitter.com/" class="lien-icone">
+        <img src="logos/twitter.png" alt="Logo Twitter" >
+      </a>
+      <a target="_blank" href="https://www.instagram.com/" class="lien-icone">
+        <img src="logos/instagram.png" alt="Logo Instagram" >
+      </a>
+   </footer>
+</body>
+</html>

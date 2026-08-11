@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Propos de Robbie Lens</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/A-Propos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope&family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--dans ce header on retrouve deux blocs un pour le logo et un autre pour
+     les liens des differentes pages-->
+    <header>
+        <nav>
+          <div class="Logo-haut">
+            <a href="index.html" class="icone">
+                <img src="logos/logo.png" alt="Logo de la page"></a>
+          </div>
+          <div>  
+            <a href="A-Propos.html">A Propos</a>
+            <a href="index.html">accueil</a>
+            <a href="portfolio.html">Portfolio</a>
+         </div>
+    </nav>
+    </header>
+     <main class="mes-requis">
+        <!--une section pour gerer le contenu text(paragraphe et liste non ordonnee)-->
+    <section>
+        <h1>A Propos</h1>
+        <div class="competence">
+            <p>photographe depuis plus de 5 ans, je realise des 
+                reportages aux photos dynamiques et pertinentes 
+                pour vos projets de communication.Creativite,qualite,
+                et serenite pour vous! Je gere tout ,depuis la 
+                direction artistique ,la realisation du reportage, 
+                jusqu'a la livraison de vos photos retouchees pretes a
+                l'emploi.
+            </p>
+            <h2>Services</h2>
+            <ul>
+                <li>Portrait seul ou a plusieurs</li>
+                <li>Shooting mode</li>
+                <li>Retouches sur mesure</li>
+                <li>Developpement</li>
+            </ul>
+        </div>
+            <!--ici on ouvre un bloc pour l'element inline qui est un lien qui conduira a la page
+            portfolio ainsi on pourra facilement appliquer un style css souhaiter uniquement a
+            cet element-->
+            <div>
+                <a href="portfolio.html" class="ajout">Voir mon portfolio</a>
+            </div>
+    </section>
+      <!--creons une section pour gerer le contenu de table qui est un taleau-->
+    <section>
+            <h2>Tarifs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Désignation</th>
+                        <th>Quantité</th>
+                        <th>Prix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Retouches photo
+                            studio professionnel</td>
+                        <td>x 800 photos</td>
+                        <td>3200€/800 photos</td>
+                    </tr>
+                    <tr>
+                        <td>Assistant photo
+                            lumière professionnel</td>
+                        <td>x 2 sets studio</td>
+                        <td>1500€/journée</td>
+                    </tr>
+                </tbody>
+            </table>
+            </h2>
+
+    </section>
+    </main>
+        <!--creeons un pieds de page avec la balise footer-->
+    <footer>
+        <div class="Logo-bas">
+              <!--creeons un lien ayant pour reference le lien de la page accueil suivi de l'image du 
+              logo robbie lens-->
+         <a href="index.html" class="icone">
+            <img src="logos/logo.png" alt="Logo" >
+         </a>
+         </div>
+         <div>
+            <!--ici on insere des liens contenant des url des pages twitter et instagram ainsi que leur logo 
+            lorsqu'on cliquera sur le logo en pieds de page ca conduira aux differents sites concernes-->
+            <a target="_blank" href="https://twitter.com/" class="lien-icone">
+                <img src="logos/twitter.png" alt="Logo Twitter" >
+            </a>
+            <a target="_blank" href="https://www.instagram.com/" class="lien-icone">
+                <img src="logos/instagram.png" alt="Logo Instagram" >
+            </a>
+         </div>
+    </footer>
+</body>
+</html>
